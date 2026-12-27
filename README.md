@@ -1,3 +1,41 @@
+# Image Comments
+
+Pin comments to an image and see replies in real time as you pan and zoom.
+
+## Getting started
+
+You'll need a free Liveblocks account. The app and tests were verified with Node.js 22.12.0.
+
+Run these commands from the repository root.
+
+```bash
+cd image-comments
+npm install
+cp -n .env.example .env.local
+```
+
+Copy your project's secret key from the [Liveblocks dashboard](https://liveblocks.io/dashboard/apikeys) into `.env.local`. Git ignores this file.
+
+```dotenv
+LIVEBLOCKS_SECRET_KEY=sk_...
+```
+
+Start the app and open the URL printed in the terminal.
+
+```bash
+npm run dev
+```
+
+To run the tests, use `npm test` from `image-comments/`.
+
+## AI usage
+
+I used ChatGPT/Codex to set up the Liveblocks starter, review the code and test the app. Claude Code implemented the features, wrote tests and helped with documentation.
+
+Claude's first version cleared the draft after a second failed submission. Codex caught this in browser testing, and Claude updated the editor to restore the latest text after each failed attempt so users can retry without retyping.
+
+---
+
 # Full Stack Developer Case Study
 
 Thank you for taking part in our hiring process. This case study is the second stage. It has one required coding task (Part B) and one optional written task (Part A).
