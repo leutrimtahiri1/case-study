@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+<defs>
+<radialGradient id="glow" cx="0" cy="0.86" r="0.75"><stop offset="0" stop-color="#154a73"/><stop offset="0.5" stop-color="#0a2138"/><stop offset="1" stop-color="#050d17" stop-opacity="0"/></radialGradient>
+<linearGradient id="centre" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#050b14"/><stop offset="1" stop-color="#14304a"/></linearGradient>
+<clipPath id="portrait"><circle cx="562" cy="798" r="178"/></clipPath>
+</defs>
+<rect width="1080" height="1350" fill="#050d17"/><rect width="1080" height="1350" fill="url(#glow)"/>
+<g font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="800" text-anchor="middle">
+<text x="540" y="180" font-size="92" fill="#ff5200" textLength="640" lengthAdjust="spacingAndGlyphs">MARLOWE VANCE</text>
+<text x="540" y="282" font-size="92" fill="#fff" textLength="750" lengthAdjust="spacingAndGlyphs">STOCK PORTFOLIO</text>
+<text x="915" y="350" font-size="34" fill="#ff5200" text-anchor="end">AUM: $4.4B</text>
+</g>
+<path d="M562.0 450.0A348 348 0 0 1 903.8 732.8L736.8 764.6A178 178 0 0 0 562.0 620.0Z" fill="#ff5200"/>
+<g transform="translate(729.6 595.4)"><circle r="44" fill="#f8fafc"/><g transform="scale(1.00)"><circle r="13" fill="#f59e0b"/><g stroke="#f59e0b" stroke-width="5" stroke-linecap="round"><path d="M0 -20V-27" transform="rotate(0)"/><path d="M0 -20V-27" transform="rotate(45)"/><path d="M0 -20V-27" transform="rotate(90)"/><path d="M0 -20V-27" transform="rotate(135)"/><path d="M0 -20V-27" transform="rotate(180)"/><path d="M0 -20V-27" transform="rotate(225)"/><path d="M0 -20V-27" transform="rotate(270)"/><path d="M0 -20V-27" transform="rotate(315)"/></g></g></g>
+<path d="M903.8 732.8A348 348 0 0 1 783.8 1066.1L675.5 935.2A178 178 0 0 0 736.8 764.6Z" fill="#d94a08"/>
+<g transform="translate(809.5 887.1)"><circle r="44" fill="#f8fafc"/><g transform="scale(1.00)"><path d="M-20 13a11 11 0 0 1 1-22 16 16 0 0 1 30-2 12 12 0 0 1 7 24z" fill="#3b82f6"/></g></g>
+<path d="M783.8 1066.1A348 348 0 0 1 413.8 1112.9L486.2 959.1A178 178 0 0 0 675.5 935.2Z" fill="#b03c08"/>
+<g transform="translate(595.0 1058.9)"><circle r="44" fill="#f8fafc"/><g transform="scale(1.00)"><path d="M0-27 21-9 0 27-21-9z" fill="#7c3aed"/><path d="M0-27 8-9 0 27-8-9z" fill="#c4b5fd"/></g></g>
+<path d="M413.8 1112.9A348 348 0 0 1 224.9 884.5L389.6 842.3A178 178 0 0 0 486.2 959.1Z" fill="#92340a"/>
+<g transform="translate(359.4 965.6)"><circle r="44" fill="#f8fafc"/><g transform="scale(1.00)"><path d="M-19 20C-24-10-4-24 22-23 24 4 9 24-13 15z" fill="#16a34a"/><path d="M-20 24C-12 6 0-5 11-12" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/></g></g>
+<path d="M224.9 884.5A348 348 0 0 1 257.0 630.3L406.0 712.2A178 178 0 0 0 389.6 842.3Z" fill="#742a08"/>
+<g transform="translate(301.1 765.0)"><circle r="37" fill="#f8fafc"/><g transform="scale(0.84)"><path d="M6-28-17 5H-2L-7 28 17-6H2z" fill="#111827"/></g></g>
+<path d="M257.0 630.3A348 348 0 0 1 413.8 483.1L486.2 636.9A178 178 0 0 0 406.0 712.2Z" fill="#5a2006"/>
+<g transform="translate(382.0 606.3)"><circle r="37" fill="#f8fafc"/><g transform="scale(0.84)"><g fill="none" stroke="#0891b2" stroke-width="6" stroke-linecap="round"><path d="M-22-8q11-11 22 0t22 0"/><path d="M-22 9q11-11 22 0t22 0"/></g></g></g>
+<path d="M413.8 483.1A348 348 0 0 1 562.0 450.0L562.0 620.0A178 178 0 0 0 486.2 636.9Z" fill="#3c1604"/>
+<g transform="translate(504.6 541.3)"><circle r="37" fill="#f8fafc"/><g transform="scale(0.84)"><circle r="9" fill="#e11d48"/><ellipse rx="26" ry="10" fill="none" stroke="#334155" stroke-width="4" transform="rotate(-28)"/></g></g>
+<circle cx="562" cy="798" r="178" fill="url(#centre)"/>
+<g clip-path="url(#portrait)"><g transform="translate(562 798)">
+<path d="M-150 190C-146 112-104 88-48 72H48C104 88 146 112 150 190Z" fill="#1b2636"/>
+<path d="M-40 70 0 132 40 70 30 48H-30Z" fill="#dbe7f3"/>
+<path d="M-12 108 0 98 12 108 7 122 14 190H-14L-7 122Z" fill="#ff5200"/>
+<path d="M-44 70-66 84-22 190H-10ZM44 70 66 84 22 190H10Z" fill="#243447"/>
+<path d="M-28 30H28V68Q0 98-28 68Z" fill="#d9a07c"/>
+<path d="M-28 52Q0 76 28 52V62Q0 86-28 62Z" fill="#bf8562"/>
+<ellipse cx="-56" cy="-18" rx="10" ry="16" fill="#d9a07c"/><ellipse cx="56" cy="-18" rx="10" ry="16" fill="#d9a07c"/>
+<path d="M-54-44C-54-92 54-92 54-44V-8C54 30 26 58 0 58S-54 30-54-8Z" fill="#ecb892"/>
+<path d="M-60-24C-74-88-40-122 4-120 52-122 74-84 60-24 56-46 50-58 40-68 14-56-22-58-38-72-50-60-56-46-60-24Z" fill="#cbd5e1"/>
+<path d="M-36-34q12-8 24-2M12-36q12-6 24 2" stroke="#94a3b8" stroke-width="6" fill="none" stroke-linecap="round"/>
+<g fill="none" stroke="#1f2937" stroke-width="4"><rect x="-42" y="-26" width="34" height="25" rx="10"/><rect x="8" y="-26" width="34" height="25" rx="10"/><path d="M-8-16q8-5 16 0"/></g>
+<circle cx="-25" cy="-13" r="4.500" fill="#1f2937"/><circle cx="25" cy="-13" r="4.500" fill="#1f2937"/>
+<path d="M0-4-7 14H5" stroke="#c98d69" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-18 32q18 10 36 0" stroke="#a65f46" stroke-width="5" fill="none" stroke-linecap="round"/>
+</g></g>
+<g font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="700" font-size="29" fill="#fff">
+<text x="808" y="492" text-anchor="start">$HLIO<tspan x="808" dy="35">22.0%</tspan></text>
+<text x="925" y="927" text-anchor="start">$NMBS<tspan x="925" dy="35">17.0%</tspan></text>
+<text x="610" y="1183" text-anchor="middle">$QRTZ<tspan x="610" dy="35">18.0%</tspan></text>
+<text x="265" y="1044" text-anchor="end">$FERN<tspan x="265" dy="35">14.0%</tspan></text>
+<text x="179" y="745" text-anchor="end">$VOLT<tspan x="179" dy="35">12.0%</tspan></text>
+<text x="298" y="508" text-anchor="end">$TIDE<tspan x="298" dy="35">10.0%</tspan></text>
+<text x="450" y="415" text-anchor="middle">$ORBT<tspan x="450" dy="35">7.0%</tspan></text>
+</g>
+<g transform="translate(1000 1290)"><circle r="32" fill="#ff5200"/><path d="M-17 11-6-7 4 5 16-13" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>
